@@ -1,0 +1,6 @@
+{
+  "name": "SkillForge",
+  "description": "India's First Creator-Era Communication & Performance Programs",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
